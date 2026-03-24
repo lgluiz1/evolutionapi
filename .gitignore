@@ -1,0 +1,10 @@
+.env
+*.log
+node_modules/
+.DS_Store
+.idea/
+.vscode/
+dist/
+evolution_instances/
+postgres_data/
+redis_data/
